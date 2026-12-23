@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bonurastudios.canzo",
+      "sha256_cert_fingerprints": [
+        "62:2F:93:A2:4C:7F:90:57:4F:C8:4C:8E:B8:27:3F:DA:B3:F2:D3:BE:6A:38:21:8E:A4:67:63:51:0A:F8:57:57",
+        "04:5D:09:54:7B:A9:D5:15:10:D5:EE:47:00:30:BE:3D:16:36:51:5B:EF:E9:5B:1A:1B:D1:87:45:10:F6:19:CC"
+      ]
+    }
+  }
+]
